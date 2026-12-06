@@ -1,0 +1,13 @@
+# 모바일 청첩장 - 개인정보 보호용 robots.txt
+# 카카오톡 / 페이스북 링크 미리보기 봇만 허용하고,
+# 검색엔진 · AI 학습 · 기타 수집 봇은 전부 차단합니다.
+# (이 파일은 저장소 맨 위, index.html 과 같은 위치에 있어야 합니다.)
+
+User-agent: kakaotalk-scrap
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Disallow: /
